@@ -1,0 +1,26 @@
+name: autodrive_showroom
+description: AutoDrive Showroom - aplikasi penjualan mobil Flutter dengan Clean Architecture, Cubit, dan Sqflite.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_bloc: ^9.1.1
+  equatable: ^2.0.8
+  sqflite: ^2.4.2+1
+  path_provider: ^2.1.5
+  path: ^1.9.1
+  intl: ^0.20.2
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
