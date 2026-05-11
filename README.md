@@ -1,6 +1,6 @@
 # AutoDrive Showroom
 
-Aplikasi mobile Flutter modern untuk penjualan mobil. Dibangun menggunakan Clean Architecture, Cubit dari flutter_bloc, dan database lokal Sqflite.
+AutoDrive Showroom adalah aplikasi showroom yang digunakan untuk mengelola inventaris kendaraan, menampilkan katalog mobil, harga, gambar, dan informasi detail kendaraan secara modern dan terstruktur.
 
 ## Fitur
 
